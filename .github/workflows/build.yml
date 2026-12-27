@@ -20,7 +20,7 @@ jobs:
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
-          foreach ($file in @('StarCraft - CmdPause.exe','StartupMap.exe','README.txt','Widescreen/runtime/python.exe','Widescreen/work/widescreen-test/startup-wide.bin','Widescreen/work/analysis-deps/keystone/keystone.dll')) {
+          foreach ($file in @('StarCraft - CmdPause.exe','StartupMap.exe','README.txt','CHANGELOG.txt','Widescreen/runtime/python.exe','Widescreen/work/widescreen-test/startup-wide.bin','Widescreen/work/analysis-deps/keystone/keystone.dll')) {
             if (!(Test-Path -LiteralPath (Join-Path 'build/package' $file))) { throw "Missing $file" }
           }
           & 'build/package/Widescreen/runtime/python.exe' -c "from keystone import Ks,KS_ARCH_X86,KS_MODE_64; assert Ks(KS_ARCH_X86,KS_MODE_64).asm('nop')[0] == [144]"
