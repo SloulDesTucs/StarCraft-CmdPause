@@ -21,7 +21,7 @@ if ($LASTEXITCODE -ne 0) { throw 'Keystone extraction failed' }
 Copy-Item -Path 'Widescreen/work/*' -Destination (Join-Path $out 'Widescreen/work') -Recurse -Force
 Copy-Item -Path 'licenses' -Destination $out -Recurse -Force
 Copy-Item -LiteralPath 'licenses/Keystone-Python.txt' -Destination (Join-Path $out 'Widescreen/Keystone-LICENSE.txt') -Force
-Copy-Item -LiteralPath 'README.txt','Changelog.txt','LICENSE' -Destination $out -Force
+Copy-Item -LiteralPath 'README.txt','CHANGELOG.txt','LICENSE' -Destination $out -Force
 Push-Location $out
 try {
  & (Join-Path $runtime 'python.exe') (Join-Path $root 'tools/build-startup-wide.py')
