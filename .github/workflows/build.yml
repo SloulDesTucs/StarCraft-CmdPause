@@ -1,0 +1,38 @@
+name: Build and release
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - name: Compile package
+        shell: pwsh
+        run: ./build.ps1
+      - name: Check package contents
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          foreach ($file in @('StarCraft - CmdPause.exe','StartupMap.exe','Readme.txt','Widescreen/runtime/python.exe','Widescreen/work/widescreen-test/startup-wide.bin','Widescreen/work/analysis-deps/keystone/keystone.dll')) {
+            if (!(Test-Path -LiteralPath (Join-Path 'build/package' $file))) { throw "Missing $file" }
+          }
+          & 'build/package/Widescreen/runtime/python.exe' -c "from keystone import Ks,KS_ARCH_X86,KS_MODE_64; assert Ks(KS_ARCH_X86,KS_MODE_64).asm('nop')[0] == [144]"
+          if ($LASTEXITCODE -ne 0) { throw 'Keystone load failed' }
+      - name: Create distribution archive
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force artifacts | Out-Null
+          Compress-Archive -Path 'build/package/*' -DestinationPath 'artifacts/StarCraft - CmdPause.zip'
+          Invoke-WebRequest 'https://github.com/keystone-engine/keystone/archive/dc7932ef2b2c4a793836caec6ecab485005139d6.zip' -OutFile 'artifacts/Keystone source.zip'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: StarCraft - CmdPause
+          path: artifacts/*
+          if-no-files-found: error

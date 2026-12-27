@@ -1,0 +1,389 @@
+{
+  "hits": [
+    {
+      "command": "stop",
+      "rva": "0xdd7410",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xdd74f0",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xdd75d0",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xdd7690",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xdd7e50",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xdd7f30",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xdd7ff0",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "hold",
+      "rva": "0xdd7470",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "hold",
+      "rva": "0xdd7550",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "hold",
+      "rva": "0xdd7630",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "hold",
+      "rva": "0xdd76d0",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "hold",
+      "rva": "0xdd7eb0",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "hold",
+      "rva": "0xdd7f90",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "stop",
+      "rva": "0xdd80d0",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xdd81b0",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xdd83b0",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xdd84d0",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xdd85d0",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xdd8690",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xdd8770",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xdd8850",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xdd8950",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xdd8a10",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xdd8af0",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xdd8cd0",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xdd8e30",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xdd8fb0",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "hold",
+      "rva": "0xdd8030",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "hold",
+      "rva": "0xdd8410",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "hold",
+      "rva": "0xdd8530",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "hold",
+      "rva": "0xdd8630",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "hold",
+      "rva": "0xdd86f0",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "hold",
+      "rva": "0xdd87d0",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "hold",
+      "rva": "0xdd88b0",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "hold",
+      "rva": "0xdd89b0",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "hold",
+      "rva": "0xdd8a70",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "stop",
+      "rva": "0xdd9130",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xdd9350",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xdd97b0",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xdd9b88",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "hold",
+      "rva": "0xdd9ba8",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "stop",
+      "rva": "0xddced0",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xddcf70",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "hold",
+      "rva": "0xddcf30",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "hold",
+      "rva": "0xddcfd0",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "stop",
+      "rva": "0xddd010",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xddd0b0",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xddd170",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xddd310",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xddd5d0",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xddd6b0",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xddd7b0",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xddd890",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xddd970",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xddda90",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xdddbb0",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xdddc90",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xddddd0",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "hold",
+      "rva": "0xddd110",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "hold",
+      "rva": "0xddd630",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "hold",
+      "rva": "0xddd710",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "hold",
+      "rva": "0xddd810",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "hold",
+      "rva": "0xddd8f0",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "hold",
+      "rva": "0xddd9d0",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "hold",
+      "rva": "0xdddad0",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "hold",
+      "rva": "0xdddc10",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "hold",
+      "rva": "0xdddcf0",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "hold",
+      "rva": "0xddde30",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "stop",
+      "rva": "0xdde670",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xdde990",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xddea30",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xddea90",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "stop",
+      "rva": "0xddeb10",
+      "target": "0x3aa0e0"
+    },
+    {
+      "command": "hold",
+      "rva": "0xdde9d0",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "hold",
+      "rva": "0xddeaf0",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "hold",
+      "rva": "0xddebd0",
+      "target": "0x3a9c30"
+    },
+    {
+      "command": "hold",
+      "rva": "0xddecb0",
+      "target": "0x3a9c30"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+﻿Patch notes v1.01
+====================
+• All functionalities of the mod were made compatible with LAN.
+• Added Widescreen support.
+• Allow to select up to 48 units at once (bypasses the standard 12-unit selection cap).
+• Expanded the number of keybinds that can be remapped.
