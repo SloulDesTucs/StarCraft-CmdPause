@@ -1,4 +1,9 @@
-﻿Patch notes v1.01
+Patch notes v1.02
+====================
+- The mod is now open source under the MIT License. 
+The source code is available on GitHub: https://github.com/SloulDesTucs/StarCraft-CmdPause
+
+Patch notes v1.01
 ====================
 • All functionalities of the mod were made compatible with LAN.
 • Added Widescreen support.

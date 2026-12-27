@@ -1,6 +1,6 @@
 # StarCraft - CmdPause
 
-An independent StarCraft utility for tactical pause, keybinds, widescreen and selection of up to 48 units. See [Readme.txt](Readme.txt) for installation, usage and compatibility.
+An independent StarCraft utility for tactical pause, keybinds, widescreen and selection of up to 48 units. See [README.txt](README.txt) for installation, usage and compatibility.
 
 ## Build
 
